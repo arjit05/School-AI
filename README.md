@@ -214,4 +214,4 @@ MIT License — use it, fork it, build on it, make it yours.
 
 ---
 
-*Built by Pranav Pandey (Roxrite0509) — BITS Pilani, Goa. Started as a conversation about novel AI architectures and ended up as a living classroom.*
+
